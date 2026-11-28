@@ -1,0 +1,153 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #E8EFF5;
+    color: #193B50;
+}
+
+.app {
+    min-height: 100vh;
+}
+
+header {
+    background: #D4E3E9;
+    padding: 22px 7%;
+    border-bottom: 1px solid #C1D4DC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #193B50;
+    font-size: 28px;
+}
+
+header p {
+    color: #456575;
+    margin: 5px 0 0;
+    font-size: 13px;
+}
+
+button {
+    background: #287D83;
+    color: #FFFFFF;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #20676C;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: #F3F7F8;
+    border: 1px solid #CEDDE2;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(25, 59, 80, 0.06);
+}
+
+.card h2,
+.card h3 {
+    color: #193B50;
+    margin-top: 0;
+}
+
+p {
+    line-height: 1.6;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    margin: 8px 0 14px;
+    border: 1px solid #B8CBD3;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: #193B50;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: 2px solid #287D83;
+    border-color: #287D83;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #34586A;
+}
+
+.error {
+    color: #A32929;
+    background: #FBEAEA;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.success {
+    color: #17634F;
+    background: #DDF1E9;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.wallet {
+    color: #456575;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 650px) {
+    header {
+        padding: 18px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+
+.stat {
+    color: #193B50;
+    font-size: clamp(24px, 4vw, 34px);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+    margin: 10px 0 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin: 18px 0;
+}
+
+button:focus-visible {
+    outline: 3px solid #8BBFC1;
+    outline-offset: 2px;
+}
